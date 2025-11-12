@@ -25,10 +25,6 @@ X_test = data['X_test']
 y_test = data['y_test']
 preds = data['preds']
 
-# st.set_page_config(page_title="🏠 Housing Price Predictor", layout="wide")
-# st.title("🏠 Housing Price Predictor & Insights")
-# st.write("Predict housing prices and explore model insights with interactive plots.")
-
 # Tabs
 tab_pred, tab_insight = st.tabs(["🔮 Predict", "📊 Model Insights"])
 
